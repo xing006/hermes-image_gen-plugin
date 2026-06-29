@@ -1,0 +1,6 @@
+name: gpt-image-2
+version: 1.0.0
+description: "Generic gpt-image-2 image generation — OpenAI-compatible Images API with configurable base URL and API key."
+author: xing006
+kind: backend
+requires_env: []

@@ -1,0 +1,6 @@
+name: agnes-image-2-1-flash
+version: 1.0.0
+description: "Agnes Image 2.1 Flash — text-to-image and image-to-image via Sapiens AI API."
+author: xing006
+kind: backend
+requires_env: []
